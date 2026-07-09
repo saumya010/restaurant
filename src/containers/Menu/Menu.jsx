@@ -27,7 +27,7 @@ const Menu = () => {
           </div>
         </div>
         <div className="g__menu-content_center">
-          <img src={images.menu} alt="Menu" />
+          <img src={images.menu} alt="Menu" loading="lazy" />
         </div>
         <div className="g__menu-content_right">
           <p className="g__menu-content_heading">Cocktails</p>

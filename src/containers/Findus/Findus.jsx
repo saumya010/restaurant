@@ -23,7 +23,7 @@ const Findus = () => {
         <button className="custom__button">Visit us</button>
       </div>
       <div className="g__wrapper_img">
-        <img src={images.findus} alt="Find us" />
+        <img src={images.findus} alt="Find us" loading="lazy" />
       </div>
     </div>
   );

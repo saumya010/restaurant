@@ -52,6 +52,14 @@
 .g__navbar-smallscreen {
   display: none;
 }
+.g__navbar-smallscreen svg {
+  transition: transform 0.2s ease, opacity 0.2s ease;
+  cursor: pointer;
+}
+.g__navbar-smallscreen svg:hover {
+  transform: scale(1.1);
+  opacity: 0.8;
+}
 .g__navbar-smallscreen_overlay {
   background-color: var(--color-black);
   bottom: 0;

@@ -17,12 +17,12 @@ const Footer = () => {
           <p className="p__opensans">+1 212-555-1230</p>
         </div>
         <div className="g__footer-logo">
-          <img src={images.gericht} alt="Logo" />
+          <img src={images.gericht} alt="Logo" loading="lazy" />
           <p className="p__opensans">
             "The best way to find yourself is to lose yourself in the service of
             others.”
           </p>
-          <img src={images.spoon} alt="Spoon" />
+          <img src={images.spoon} alt="Spoon" loading="lazy" />
           <div className="g__footer-logo_icons">
             <FiFacebook />
             <FiTwitter />

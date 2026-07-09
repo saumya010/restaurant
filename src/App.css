@@ -15,7 +15,7 @@ body {
 }
 
 .g__bg {
-  background: url("./assets/bg.png");
+  background: url("./assets/bg.webp");
   background-position: center;
   background-size: cover;
   background-repeat: repeat;
@@ -71,6 +71,12 @@ body {
   border: none;
   outline: none;
   cursor: pointer;
+  transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+.custom__button:hover {
+  background-color: var(--color-white);
+  transform: translateY(-2px);
 }
 
 .p__cormorant {

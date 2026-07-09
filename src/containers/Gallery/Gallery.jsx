@@ -42,7 +42,7 @@ const Gallery = () => {
               className="g__gallery-images_card flex__center"
               key={img + index}
             >
-              <img src={img} alt="Gallery" />
+              <img src={img} alt="Gallery" loading="lazy" />
               <BsInstagram className="gallery__image-icon" />
             </div>
           ))}

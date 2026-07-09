@@ -14,7 +14,13 @@ const Header = () => {
           volutpat morbi facilisis quam scelerisque sapien. Et, penatibus
           aliquam amet tellus
         </p>
-        <button type="button" className="custom__button">
+        <button
+          type="button"
+          className="custom__button"
+          onClick={() =>
+            document.getElementById("menu")?.scrollIntoView({ behavior: "smooth" })
+          }
+        >
           Explore Menu
         </button>
       </div>

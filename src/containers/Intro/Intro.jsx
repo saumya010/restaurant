@@ -1,7 +1,7 @@
 import React, { useRef, useState } from "react";
 import "./intro.css";
 import { BsFillPlayFill, BsPauseFill } from "react-icons/bs";
-import { meal } from "../../constants";
+import { images, meal } from "../../constants";
 
 const Intro = () => {
   const vidRef = useRef();
@@ -19,6 +19,8 @@ const Intro = () => {
         loop
         controls={false}
         muted
+        preload="none"
+        poster={images.gallery01}
         ref={vidRef}
       />
       <div className="g__video-overlay flex__center">

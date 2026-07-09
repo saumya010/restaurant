@@ -6,7 +6,7 @@ import { Subheading } from "../../components";
 const AwardCard = ({ award: { imgUrl, title, subtitle } }) => {
   return (
     <div className="g__laurels_awards-card">
-      <img src={imgUrl} alt={title} />
+      <img src={imgUrl} alt={title}  loading="lazy" />
       <div className="g__laurels_awards-card_content">
         <p className="p__cormorant" style={{ color: "#dcca87" }}>
           {title}
@@ -32,7 +32,7 @@ const Laurels = () => {
         </div>
       </div>
       <div className="g__wrapper_img">
-        <img src={images.laurels} alt="Laurels" />
+        <img src={images.laurels} alt="Laurels" loading="lazy" />
       </div>
     </div>
   );
